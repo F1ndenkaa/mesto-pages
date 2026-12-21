@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="./assets/like-active-DB-hW2aa.svg" type="image/svg+xml">
   <title>Mesto Russia</title>
-  <script type="module" crossorigin src="./assets/index-JqWUy26a.js"></script>
+  <script type="module" crossorigin src="./assets/index-B2rDNw8s.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-Beuc9GAW.css">
 </head>
 <body class="page">
@@ -43,6 +43,7 @@
         <input class="popup__input popup__input_type_name" name="name"
           aria-label="Имя" placeholder="Имя"
           required minlength="2" maxlength="40" pattern="[a-zA-Zа-яА-ЯёЁ \-]+"
+          data-error-message="Разрешены только латинские, кириллические буквы, знаки дефиса и пробелы"
           aria-describedby="name-error">
         <span class="popup__error" id="name-error" aria-live="polite"></span>
       </label>
@@ -65,7 +66,7 @@
       <label class="popup__label">
         <input class="popup__input popup__input_type_avatar" name="avatar"
           aria-label="Ссылка на аватар" placeholder="Ссылка на аватар"
-          required type="url" pattern="https?://.+"
+          required type="url"
           aria-describedby="avatar-error">
         <span class="popup__error" id="avatar-error" aria-live="polite"></span>
       </label>
@@ -82,13 +83,14 @@
         <input class="popup__input popup__input_type_card-name" name="title"
           aria-label="Название" placeholder="Название"
           required minlength="2" maxlength="30" pattern="[a-zA-Zа-яА-ЯёЁ \-]+"
+          data-error-message="Разрешены только латинские, кириллические буквы, знаки дефиса и пробелы"
           aria-describedby="title-error">
         <span class="popup__error" id="title-error" aria-live="polite"></span>
       </label>
       <label class="popup__label">
         <input class="popup__input popup__input_type_url" name="url"
           aria-label="Ссылка на картинку" placeholder="Ссылка на картинку"
-          required type="url" pattern="https?://.+"
+          required type="url"
           aria-describedby="url-error">
         <span class="popup__error" id="url-error" aria-live="polite"></span>
       </label>
